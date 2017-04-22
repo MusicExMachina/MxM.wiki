@@ -1,0 +1,1 @@
+MxM (Music ex Machina) is a musical machine learning project which allows for 
