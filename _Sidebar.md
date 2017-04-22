@@ -1,1 +1,1 @@
-MxM (Music ex Machina) is a musical machine learning project which allows for 
+MxM (Music ex Machina) is a musical machine learning project which aims to replicate the styles of famous composers and songwriters. It entails a file format, (.mxm) tools for MIDI handling, and a variety of machine learning functions for the purpose of style replication.
