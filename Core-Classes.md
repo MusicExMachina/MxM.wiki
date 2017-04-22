@@ -18,10 +18,10 @@ Similar to pitch classes, interval classes are a wrapping 12-element set (think 
 Count describes music's time aspect- a fractional depiction of measures. In MxM, measures can be uneven in size but are treated the same in a Count. For instance, Count 4/3 is the same regardless of whether we're in 4/4 time or 3/4.
 
 ### Time Signature ###
-Representing a musical time signature, the TimeSignature class is like a simplified Count.
+Representing a musical time signature, the TimeSignature class is like a simplified count. It represents the number of beats in a measure and the size of such beats. Every measure in a passage has an implicit time signature.
 
 ### Tempo ###
-Tempo is represented in beats per minute.
+Tempo is a measure (ha!) of measure length in real-world time. Tempo is represented in beats per minute, just as in traditional musical contexts.
 
 ## Other ##
 ### Dynamic ###
