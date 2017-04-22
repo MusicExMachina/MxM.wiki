@@ -1,1 +1,1 @@
-The internal music structure of 
+The internal musical structure of MxM, Passage is the most widespread class in MxM. [To be continued]
