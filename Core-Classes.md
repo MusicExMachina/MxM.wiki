@@ -13,14 +13,16 @@ The "distance" between any two pitches is called an interval. Intervals themselv
 ### Interval Class ###
 Similar to pitch classes, interval classes are a wrapping 12-element set (think unison, minor second, major second) which remove the octave component of regular intervals. They can, of course, be added, and wrap correspondingly. 
 
-## Count ##
+## Time ##
+### Count ###
 Count describes music's time aspect- a fractional depiction of measures. In MxM, measures can be uneven in size but are treated the same in a Count. For instance, Count 4/3 is the same regardless of whether we're in 4/4 time or 3/4.
 
-## Time Signature ##
+### Time Signature ###
 Representing a musical time signature, the TimeSignature class is like a simplified Count.
 
-## Tempo ##
+### Tempo ###
 Tempo is represented in beats per minute.
 
-## Dynamic ##
+## Other ##
+### Dynamic ###
 Dynamics are represented on a 0 (niente) - 255 (fortississimo) scale.
