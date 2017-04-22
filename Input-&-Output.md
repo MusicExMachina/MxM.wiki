@@ -1,5 +1,4 @@
-# MxM Input & Output #
- Enclosed in the MxM MIDI module are a number of tools for dealing with MIDI files- downloading or loading them, converting them to .mxm, playing them, and so on.
+Enclosed in the MxM MIDI module are a number of tools for dealing with MIDI files- downloading or loading them, converting them to .mxm, playing them, and so on.
 
 ## Loading & Downloading ##
 MxM wraps Java MIDI's functionality for convenience- allowing you to load a file from a file location or download a file from a url.
